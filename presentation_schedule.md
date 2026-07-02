@@ -1,4 +1,4 @@
-# Python for Data Analysis – Presentation Schedule
+# Python for Data Analysis Presentation Schedule
 
 | **Date**            | **Student(s)**                   | **Project / Dataset**                                                    | **Repository**                                                                                       |
 | :------------------ | :------------------------------- | :----------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------- |
