@@ -1,0 +1,33 @@
+# Python for Data Analysis Presentation Schedule
+
+| Date | Student(s) | Dataset / Project Title | Repo |
+|------|------------|-------------------------|:----:|
+| **7 July 2026** | Wurdack, Roman | Stock Market Data via Yahoo Finance / Stock Market Oscillography | R1 |
+| **7 July 2026** | Butt, Muhammad Haris | Supply chain analytics and delivery performance analysis | R2 |
+| **7 July 2026** | Hruschka, Johanna; Stettin, Timo | Formula 1 data analysis | R3 |
+| **7 July 2026** | Exner, Phillip; Scherl, Carolin | World Athletics marathon rankings (2019–2023) | R4 |
+| **14 July 2026** | Gioia, Giorgio | Impact of SEO on e-commerce sales | R5 |
+| **14 July 2026** | Harsch, Nelly | EC Funded CAVIAR project dataset | R6 |
+| **14 July 2026** | Koriath, Bela; Bächle, Lukas | German Federal Statistical Office dataset analysis | R7 |
+| **14 July 2026** | Faghihi, Shoreh; Abbasi, Maha | U.S. airline traffic and flight booking analysis | R8 |
+| **21 July 2026** | Öner, Rotinda; Wang, Leixian | Amazon books dataset | R9 |
+| **21 July 2026** | Willmann, Nikolas | Bundesliga data | R10 |
+| **21 July 2026** | Bold, Jeruscha; Hunzinger, Diana | Student performance dataset | R11 |
+| **To be announced** | Bartnick, Charlotte | Representation of women among doctoral candidates in German universities | R12 |
+
+## GitHub Repositories
+
+| Repo | Repository |
+|:----:|------------|
+| **R1** | <https://github.com/xylokopa/Fy-Nance/blob/main/Fy-Nance_14_neu.py> |
+| **R2** | <https://github.com/mharisbutt-de/End-to-End-Supply-Chain-Delivery-Time-Analysis-Project-Using-Python> |
+| **R3** | <https://github.com/...> |
+| **R4** | <https://gitlab.uni-freiburg.de/pe98/marathon-data-analysation> |
+| **R5** | <https://gitlab.rz.uni-freiburg.de/gg151/seo-statistical-analysis> |
+| **R6** | *To be provided* |
+| **R7** | *To be provided* |
+| **R8** | <https://github.com/Maha-abs/U.S.-Airline-Traffic-Dataset-2003-2023-> |
+| **R9** | <https://github.com/cRotinda/Book_Data_Analysis_Project> |
+| **R10** | <https://github.com/WilliTropical/bundesliga-home-advantage-covid/> |
+| **R11** | <https://github.com/jeruschabold-hash/Projekt-study-behaviors-Diana-Jeruscha-> |
+| **R12** | <https://gitlab.uni-freiburg.de/cb1152/pythonproject_cb> |
