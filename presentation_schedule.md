@@ -14,4 +14,3 @@
 |                     | Willmann, Nikolas                | Bundesliga Data Analysis                                                 | [View Repository](https://github.com/WilliTropical/bundesliga-home-advantage-covid/)                                    |
 |                     | Harsch, Nelly                    | EC-Funded CAVIAR Project Dataset                                         | [View Repository](https://github.com/nellyharsch/data_project_Nelly_Harsch)                                             |
 | **To be announced** | Bartnick, Charlotte              | Representation of Women Among Doctoral Candidates in German Universities | [View Repository](https://gitlab.uni-freiburg.de/cb1152/pythonproject_cb)                                               |
-                                             |
