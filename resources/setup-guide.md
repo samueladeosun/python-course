@@ -5,7 +5,7 @@
 1. Go to [python.org](https://www.python.org/downloads/)
 2. Download Python 3.8 or higher
 3. Run the installer
-4. ✅ **Important:** Check "Add Python to PATH"
+4. **Important:** Check "Add Python to PATH"
 5. Click "Install Now"
 
 ### Verify Installation
@@ -82,6 +82,6 @@ jupyter notebook
 
 ---
 
-## You're Ready! 🚀
+## Next step
 
-Once everything is installed, head to **Module 1: Python Basics** to get started!
+Once everything is installed, start with [Module 1: Python Basics](../notebooks/01-python-basics.ipynb).

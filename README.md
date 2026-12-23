@@ -1,85 +1,42 @@
-# Python for Data Analysis - Course Repository
+# Python for Data Analysis
 
-Welcome to the **Python for Data Analysis** course repository! This is a comprehensive introductory course on Python programming with a focus on data analysis, designed for Nigerian Students in Freiburg (NiSiF).
+Introductory notes on Python for data analysis, prepared for NiSiF (Nigerian Students in Freiburg). No programming experience is assumed.
 
-## 📚 Course Overview
+**Status:** under development. Module 1 and its assignments are available; the remaining modules are planned for 2027.
 
-This course will guide you through:
-- **Python Basics** - Variables, data types, and control flow
-- **Data Structures** - Lists, dictionaries, tuples, and sets
-- **Functions & Modules** - Writing reusable code
-- **Data Analysis with Pandas** - Working with datasets
-- **Data Visualization** - Creating meaningful charts and plots
-- **NumPy Essentials** - Numerical computing
-- **Real-world Projects** - Applying your skills
+## Course plan
 
-## 🚀 Getting Started
+| Module | Topic | Contents | Status |
+|---|---|---|---|
+| 0 | Setup | Installing Python and Jupyter | [setup guide](resources/setup-guide.md) |
+| 1 | Python basics | Variables, data types, operators, if/else, loops | [notebook](notebooks/01-python-basics.ipynb), assignments [1](assignments/assignment-01.md), [2](assignments/assignment-02.md), [3](assignments/assignment-03.md) |
+| 2 | Data structures | Lists, tuples, dictionaries, sets | planned |
+| 3 | Functions and files | Writing functions, modules, reading and writing files | planned |
+| 4 | NumPy | Arrays, vectorised computation, random numbers | planned |
+| 5 | pandas | Loading, cleaning, filtering and summarising tables | planned |
+| 6 | Visualisation | Plots with Matplotlib and seaborn | planned |
+| 7 | Mini project | A small analysis of a real data set, from question to plots | planned |
 
-### Prerequisites
-- A computer with Python 3.8+ installed
-- A code editor (VS Code, PyCharm, Jupyter Notebook, or similar)
-- Basic comfort with command-line/terminal
+## Getting started
 
-### How to Use This Repository
+1. Install Python and Jupyter as described in the [setup guide](resources/setup-guide.md), or work in the browser with [Google Colab](https://colab.research.google.com).
+2. Download this repository (**Code → Download ZIP**) or clone it:
+   ```
+   git clone https://github.com/samueladeosun/python-course.git
+   ```
+3. Open `notebooks/01-python-basics.ipynb` in Jupyter and work through it, then do the assignments.
 
-1. **Read the lessons** in the `modules/` folder (Markdown files)
-2. **Follow along with notebooks** in the `notebooks/` folder (Jupyter notebooks)
-3. **Complete assignments** in the `assignments/` folder
-4. **Check resources** for cheat sheets and helpful links
+The later modules use
 
-## 📖 Course Modules
-
-| Module | Topic | Notebook |
-|--------|-------|----------|
-| 1 | Python Basics | [01-python-basics.ipynb](notebooks/01-python-basics.ipynb) |
-| 2 | Data Structures | [02-data-structures.ipynb](notebooks/02-data-structures.ipynb) |
-| 3 | Functions & Modules | [03-functions-modules.ipynb](notebooks/03-functions-modules.ipynb) |
-| 4 | Introduction to Pandas | [04-intro-to-pandas.ipynb](notebooks/04-intro-to-pandas.ipynb) |
-| 5 | Data Visualization | [05-data-visualization.ipynb](notebooks/05-data-visualization.ipynb) |
-
-## 💾 Setup Instructions
-
-### Installing Required Libraries
-
-Open your terminal/command prompt and run:
-
-```bash
-pip install jupyter pandas numpy matplotlib seaborn
+```
+pip install jupyter numpy pandas matplotlib seaborn
 ```
 
-### Running Jupyter Notebooks
+## Further material
 
-Navigate to the course directory and start Jupyter:
+- [Python for Data Analysis](https://pfaffelh.github.io/python_for_data/), lecture notes by Peter Pfaffelhuber, University of Freiburg
+- [The official Python tutorial](https://docs.python.org/3/tutorial/)
 
-```bash
-jupyter notebook
-```
+## Contact
 
-Then open any `.ipynb` file to start learning!
-
-## 📝 Assignments
-
-Assignments are in the `assignments/` folder. Each assignment includes:
-- Clear instructions
-- Example code
-- Expected outcomes
-
-## 📚 Additional Resources
-
-Check the `resources/` folder for:
-- Python cheat sheets
-- Pandas quick reference
-- Useful links and documentation
-
-## ❓ Questions & Discussion
-
-- **Issues**: Use GitHub Issues to ask questions or report problems
-- **Discussions**: Participate in course discussions (coming soon!)
-
-## 📧 Contact
-
-If you have any questions or suggestions, feel free to open an issue or reach out!
-
----
-
-**Happy Learning! Let's master Python for Data Analysis together! 🐍📊**
+Questions and suggestions are welcome as a [GitHub issue](https://github.com/samueladeosun/python-course/issues) or by email to Samuel A. Adeosun (samuel.adeosun@stochastik.uni-freiburg.de).
